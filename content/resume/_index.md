@@ -10,7 +10,7 @@ draft: false
 User- and business-oriented software engineer with 19 years of professional experience, including 16 years in Android development. Passionate about creating intuitive, impactful products and empowering engineers through streamlined processes and robust architecture.
 
 ## Core Proficiencies
-- **Android Ecosystem:** 16+ years expertise. Deep knowledge of Jetpack Compose, Kotlin, Dagger 2, Metro, Coil, Room, Android Lint, Java, and XML layouts. Proficient in Gson, KotlinX serialization, Retrofit, Okhttp, Paparazzi, Material Design, and Coroutines/Flow.
+- **Android Ecosystem:** 16+ years expertise. Deep knowledge of Jetpack Compose, Kotlin, MVI architecture, Dagger 2, Metro, Coil, Room, Android Lint, Java, and XML layouts. Proficient in Gson, KotlinX serialization, Retrofit, Okhttp, Paparazzi, Material Design, and Coroutines/Flow.
 - **Cross-Platform Development:** Experience with Kotlin Multiplatform, Flutter, and React Native.
 - **Tooling and Infrastructure:** IntelliJ plugin development, Gradle plugin/extension system, AST manipulation, and language server (LSP) development.
 - **Systems Programming:** Rust, including CLI tooling and developer tools.
